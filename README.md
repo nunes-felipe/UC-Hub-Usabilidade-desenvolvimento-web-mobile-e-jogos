@@ -2,6 +2,14 @@
 
 Projeto da UC **Usabilidade, desenvolvimento web, mobile e jogos**.
 
+
+## Downloads para a apresentação
+
+- [Jogar no computador (HTML)](https://github.com/nunes-felipe/UC-Hub-Usabilidade-desenvolvimento-web-mobile-e-jogos/releases/download/v1.0.0/HockeyDeMesa.html) — baixe e abra no Chrome, Edge ou Firefox.
+- [Instalar no Android (APK)](https://github.com/nunes-felipe/UC-Hub-Usabilidade-desenvolvimento-web-mobile-e-jogos/releases/download/v1.0.0/HockeyDeMesa.apk)
+- [Baixar o projeto completo (ZIP)](https://github.com/nunes-felipe/UC-Hub-Usabilidade-desenvolvimento-web-mobile-e-jogos/releases/download/v1.0.0/HockeyDeMesa-A3-Completo.zip)
+- [Baixar a apresentação (PowerPoint)](https://github.com/nunes-felipe/UC-Hub-Usabilidade-desenvolvimento-web-mobile-e-jogos/releases/download/v1.0.0/Hoquei-de-Mesa-Apresentacao-Final.pptx)
+
 ## Integrantes
 
 - **Luiz Felipe Nunes dos Santos**
